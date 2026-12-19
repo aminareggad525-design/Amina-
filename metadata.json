@@ -1,0 +1,8 @@
+{
+  "name": "Remix دليلك إلى العمرة",
+  "description": "دليل إسلامي شامل ومبسط لأداء مناسك العمرة خطوة بخطوة وفق الكتاب والسنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
